@@ -3,18 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nethravathi's Personal Portfolio Website">
+
+    <meta name="description" content="Nethravathi's Personal Portfolio - AI and ML Student">
+
     <title>Nethravathi | Personal Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <header>
+    <header class="header">
         <nav class="navbar">
-            <a href="#home" class="logo">Nethravathi<span>.</span></a>
 
-            <ul class="nav-links">
+            <a href="#home" class="logo">
+                NETHRAVATHI<span>.S</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
@@ -24,152 +31,358 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">☰</button>
+            <a href="#contact" class="nav-button">Let's Connect</a>
+
+            <button class="menu-btn" id="menu-btn"
+                aria-label="Toggle navigation">☰</button>
+
         </nav>
     </header>
+
 
     <main>
 
         <!-- Home Section -->
         <section id="home" class="hero">
+
             <div class="hero-content">
-                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-                <h1>Hello, I'm <span>Nethravathi</span></h1>
-                <h2>Aspiring Professional</h2>
-                <p>
-                    Passionate about technology, learning new skills,
-                    and building meaningful digital solutions.
+
+                <p class="welcome">
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1>
+                    Hello, I'm <span>Nethravathi</span>
+                </h1>
+
+                <h2>
+                    Aspiring AI & ML Professional
+                </h2>
+
+                <p class="hero-description">
+                    Passionate about technology, artificial intelligence
+                    and innovation. I enjoy learning new technologies
+                    and building meaningful digital solutions that
+                    solve real-world problems.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
-                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+
+                    <a href="#projects" class="btn primary-btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+
                 </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank"
+                        rel="noopener noreferrer">GitHub</a>
+
+                    <a href="https://www.linkedin.com/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
+
             </div>
+
+
+            <!-- Profile Photo -->
+            <div class="hero-image">
+
+                <div class="profile-frame">
+
+                    <img
+                        src="images/profile.jpeg"
+                        alt="Nethravathi Profile Photo"
+                        class="profile-photo"
+                    >
+
+                </div>
+
+                <div class="image-decoration"></div>
+
+            </div>
+
         </section>
+
+
+        <!-- Highlights -->
+        <section class="highlights">
+
+            <div class="highlight-card">
+                <span>01</span>
+                <h3>Education</h3>
+                <p>Computer Science Engineering</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>02</span>
+                <h3>Technology</h3>
+                <p>AI, ML and Software Development</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>03</span>
+                <h3>Projects</h3>
+                <p>Creative Digital Solutions</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>04</span>
+                <h3>Goal</h3>
+                <p>Growing as a Technology Professional</p>
+            </div>
+
+        </section>
+
 
         <!-- About Section -->
         <section id="about" class="section">
+
             <div class="section-heading">
                 <p>GET TO KNOW ME</p>
                 <h2>About Me</h2>
             </div>
 
             <div class="about-content">
+
                 <div class="about-text">
+
                     <h3>Who I Am</h3>
+
                     <p>
-                        I am Nethravathi, an enthusiastic learner with an
-                        interest in technology and software development.
+                        I am Nethravathi, an enthusiastic learner
+                        with a strong interest in technology,
+                        artificial intelligence and software development.
                         I enjoy exploring new concepts, improving my
-                        technical knowledge, and working on projects
+                        technical knowledge and working on projects
                         that solve real-world problems.
                     </p>
+
                 </div>
+
             </div>
+
         </section>
+
 
         <!-- Education Section -->
         <section id="education" class="section">
+
             <div class="section-heading">
                 <p>MY ACADEMIC BACKGROUND</p>
                 <h2>Education</h2>
             </div>
 
             <div class="info-card">
-                <h3>Academic Qualification</h3>
-                <p>Add your degree and specialization here.</p>
-                <p>Add your college or university name.</p>
+
+                <h3>B.E. Computer Science Engineering</h3>
+
+                <p>
+                    Specialization: Artificial Intelligence
+                    and Machine Learning
+                </p>
+
+                <p>
+                    Sapthagiri NPS University
+                </p>
+
+                <p>
+                    Expected Graduation: 2028
+                </p>
+
             </div>
+
         </section>
+
 
         <!-- Skills Section -->
         <section id="skills" class="section">
+
             <div class="section-heading">
                 <p>WHAT I KNOW</p>
                 <h2>My Skills</h2>
             </div>
 
             <div class="skills-grid">
+
                 <div class="skill-card">HTML</div>
                 <div class="skill-card">CSS</div>
                 <div class="skill-card">JavaScript</div>
                 <div class="skill-card">Python</div>
                 <div class="skill-card">Git & GitHub</div>
                 <div class="skill-card">Database Management</div>
+
             </div>
+
         </section>
+
 
         <!-- Projects Section -->
         <section id="projects" class="section">
+
             <div class="section-heading">
                 <p>MY RECENT WORK</p>
                 <h2>Projects</h2>
             </div>
 
             <div class="projects-grid">
+
                 <div class="project-card">
+
+                    <span class="project-number">01</span>
+
                     <h3>Easy Marga</h3>
-                    <p>A project focused on simplifying bus management and travel-related processes.</p>
+
+                    <p>
+                        A project focused on simplifying bus
+                        management and travel-related processes.
+                    </p>
+
                 </div>
 
+
                 <div class="project-card">
+
+                    <span class="project-number">02</span>
+
                     <h3>Helping Key</h3>
-                    <p>A platform designed to connect people with useful assistance and support.</p>
+
+                    <p>
+                        A platform designed to connect people
+                        with useful assistance and support.
+                    </p>
+
                 </div>
 
+
                 <div class="project-card">
+
+                    <span class="project-number">03</span>
+
                     <h3>Global Trade Complaints Platform</h3>
-                    <p>A platform developed to manage and handle trade-related complaints.</p>
+
+                    <p>
+                        A platform developed to manage and
+                        handle trade-related complaints.
+                    </p>
+
                 </div>
 
+
                 <div class="project-card">
+
+                    <span class="project-number">04</span>
+
                     <h3>SkyHealth AI</h3>
-                    <p>An AI-based healthcare project focused on health monitoring and alerts.</p>
+
+                    <p>
+                        An AI-based healthcare project focused
+                        on health monitoring and alerts.
+                    </p>
+
                 </div>
+
             </div>
+
         </section>
+
 
         <!-- Certifications Section -->
         <section id="certifications" class="section">
+
             <div class="section-heading">
                 <p>MY ACHIEVEMENTS</p>
                 <h2>Certifications</h2>
             </div>
 
             <div class="info-card">
-                <p>Add your completed courses, certifications and achievements here.</p>
+
+                <p>
+                    My completed courses, certifications
+                    and technical achievements.
+                </p>
+
+                <p>
+                    More details will be added soon.
+                </p>
+
             </div>
+
         </section>
+
 
         <!-- Contact Section -->
         <section id="contact" class="section">
+
             <div class="section-heading">
                 <p>LET'S CONNECT</p>
                 <h2>Contact Me</h2>
             </div>
 
             <div class="contact-content">
-                <p>Have a question or an opportunity? Feel free to get in touch.</p>
+
+                <p>
+                    Have a question or an opportunity?
+                    Feel free to get in touch.
+                </p>
 
                 <form id="contact-form">
-                    <input type="text" id="name" placeholder="Your Name" required>
-                    <input type="email" id="email" placeholder="Your Email" required>
-                    <input type="text" id="subject" placeholder="Subject" required>
-                    <textarea id="message" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn primary-btn">Send Message</button>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Your Email"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Subject"
+                        required
+                    >
+
+                    <textarea
+                        id="message"
+                        placeholder="Your Message"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message
+                    </button>
+
                 </form>
 
                 <p id="form-status"></p>
+
             </div>
+
         </section>
 
     </main>
 
+
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Nethravathi. All Rights Reserved.</p>
+    <footer class="footer">
+
+        <p>
+            © <span id="year"></span> Nethravathi.S
+        </p>
+
     </footer>
+
 
     <script src="script.js"></script>
 
