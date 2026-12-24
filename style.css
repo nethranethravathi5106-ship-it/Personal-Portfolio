@@ -554,3 +554,151 @@ a {
         font-size: 31px;
     }
 }
+/* Education Section */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.education-card {
+    background: var(--navy-card);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+}
+
+.education-year {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.education-card h3 {
+    color: var(--cream);
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.education-card h4 {
+    color: var(--gold-light);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+/* Technical Skills Cards */
+
+.skill-card {
+    min-height: 135px;
+    text-align: left;
+    padding: 25px 20px;
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.skill-card h3 {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+/* Featured Projects */
+
+.project-tech {
+    display: block;
+    margin-top: 22px;
+    color: var(--gold-light);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.project-card h3 {
+    color: var(--gold-light);
+    margin-bottom: 15px;
+}
+/* Achievements Section */
+
+.achievement-card {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.achievement-label {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.achievement-card h3 {
+    color: var(--gold-light);
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+.achievement-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.achievement-details {
+    margin-top: 20px;
+}
+
+.achievement-details strong {
+    color: var(--cream);
+}
+/* Certifications Section */
+
+.certifications-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.certification-card {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.certification-card h3 {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.certification-card ul {
+    padding-left: 20px;
+}
+
+.certification-card li {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 760px) {
+    .certifications-list {
+        grid-template-columns: 1fr;
+    }
+}
